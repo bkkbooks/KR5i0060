@@ -1,0 +1,122 @@
+canonical_identifier: bkk:krp/KR5i0060/v1
+canonical_location: https://kanripo.org/bkk/KR5i0060/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 瓊琯白真人集
+  identifiers:
+    alt_id:
+    - JY185
+  date: '2015-08-29 17:54:06.152735'
+  source:
+    repository: kanripo
+    path: KR5i0060
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  base_edition: CK-KZ
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: CK-KZ
+  label: 【重刊道藏輯要】
+- short: CK-KZ-jye
+- short: YP-C
+  label: 【原版道藏輯要】
+- short: KR5i0060
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0060_001.yaml, hash: 'sha256:7de8d426942426dbb6e6308d6878d84d210d8a3d39098ad67091739e40ac5053'}
+  - {seq: 2, filename: KR5i0060_002.yaml, hash: 'sha256:af2bcd53fb65a06b530b16341a9c36e0f0df86d57c586df3cda049dc5bd08e96'}
+  - {seq: 3, filename: KR5i0060_003.yaml, hash: 'sha256:2d54342a688e9f1a67adbb2cd2f068e557ddc9bdc1cc3a1ce82eaacb8d663473'}
+  - {seq: 4, filename: KR5i0060_004.yaml, hash: 'sha256:5b0a482b884f0f552c55f336d4b23f8565d795990f2c143e0b110dc9ca6304c7'}
+  - {seq: 5, filename: KR5i0060_005.yaml, hash: 'sha256:cbe7d2be967b8f0b78c7eeb562e19efbc108397bd898c0e562eb4ee0b4f5610c'}
+  - {seq: 6, filename: KR5i0060_006.yaml, hash: 'sha256:0b887dec5896cda31122f192a56d184a94f9db70cee27fad8a7e2872f5adb53b'}
+  - {seq: 7, filename: KR5i0060_007.yaml, hash: 'sha256:5522244e64825eed5163a10ecca7f81664d71e6d966114835d9cbdc5709b7a38'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0060_001.markers.yaml, hash: 'sha256:c15d73de96c79e95283bb983e61609144b422aa7ed8632a58041377c726bfbf5'}
+  - {seq: 2, role: markers, filename: assets/KR5i0060_002.markers.yaml, hash: 'sha256:c97ae09b782b5e810148840c63f4c630f9994afef941626d2ddeecf0d6f34ce0'}
+  - {seq: 3, role: markers, filename: assets/KR5i0060_003.markers.yaml, hash: 'sha256:b42398134245d64bf7fe7c2a51d02cda7a0b765348243fcca44047ef5091fbd1'}
+  - {seq: 4, role: markers, filename: assets/KR5i0060_004.markers.yaml, hash: 'sha256:604fddbaea57a6c21a3a7e9a62f3c72a8a1e251cb220a5254cabdd425cbb40ef'}
+  - {seq: 5, role: markers, filename: assets/KR5i0060_005.markers.yaml, hash: 'sha256:6be66487170ef57ca80e4e67fde95fdf8cb6d6a09c72a34da7e3fc721e855813'}
+  - {seq: 6, role: markers, filename: assets/KR5i0060_006.markers.yaml, hash: 'sha256:b68cf8ae39f7d790221ff948898f24622e331f97636da86d46f2f07b2a41255d'}
+  - {seq: 7, role: markers, filename: assets/KR5i0060_007.markers.yaml, hash: 'sha256:aea0b4e48d946fa811a532ef69c4173336c3388051971715301dc7d9ef303f17'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: CK-KZ_KR5i0060_01p001a
+    span:
+    - body
+    - 0
+    - 2776
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: CK-KZ_KR5i0060_02p001a
+    span:
+    - body
+    - 0
+    - 7884
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: CK-KZ_KR5i0060_03p001a
+    span:
+    - body
+    - 0
+    - 18360
+  label: juan 003
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: CK-KZ_KR5i0060_04p001a
+    span:
+    - body
+    - 0
+    - 20843
+  label: juan 004
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: CK-KZ_KR5i0060_05p001a
+    span:
+    - body
+    - 0
+    - 23950
+  label: juan 005
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: CK-KZ_KR5i0060_06p001a
+    span:
+    - body
+    - 0
+    - 23982
+  label: juan 006
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: CK-KZ_KR5i0060_07p001a
+    span:
+    - body
+    - 0
+    - 21681
+  label: juan 007
+  type: section
+  level: 1
+hash: sha256:048aa9400fa3b6bd34826f21508d146496020aa61153d9625a9607a8b97cd09e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
